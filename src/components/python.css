@@ -1,0 +1,94 @@
+.py-workspace {
+  margin: 20px 0;
+  padding: 17px;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: var(--surface);
+}
+.py-workspace h3 {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+.py-workspace .tabs {
+  margin: 10px 0;
+}
+.py-workspace p {
+  font-size: 14px;
+}
+.py-workspace pre {
+  position: relative;
+  overflow: auto;
+  max-height: min(65vh, 580px);
+  background: var(--sub);
+  border-radius: 10px;
+  margin: 12px 0;
+  padding: 12px 0;
+  line-height: 1.78;
+  font-size: 14px;
+  letter-spacing: 0;
+  tab-size: 4;
+  color: var(--text);
+}
+.py-workspace code {
+  display: block;
+  width: max-content;
+  min-width: 100%;
+}
+.py-workspace .py-line {
+  display: block;
+  min-height: 1.78em;
+  padding: 0 17px 0 0;
+}
+.py-workspace .py-line::before {
+  content: attr(data-number);
+  display: inline-block;
+  width: 3.7em;
+  text-align: right;
+  color: var(--muted);
+  padding-right: 12px;
+  margin-right: 12px;
+  border-right: 1px solid var(--border);
+  font-size: 12px;
+  user-select: none;
+}
+.py-workspace .marked {
+  box-shadow: inset 3px 0 var(--orange);
+  background: color-mix(in srgb, var(--orange) 13%, transparent);
+}
+.py-workspace .py-marker {
+  color: var(--accent);
+  font-weight: 600;
+}
+.py-workspace .token.comment {
+  color: var(--muted);
+  font-style: italic;
+}
+.py-workspace :is(.token.keyword, .token.boolean) {
+  color: var(--accent);
+  font-weight: 630;
+}
+.py-workspace :is(.token.function, .token.builtin, .token.class-name) {
+  color: var(--blue);
+}
+.py-workspace .token.string {
+  color: var(--green);
+}
+.py-workspace .token.number {
+  color: var(--red);
+}
+@media (max-width: 580px) {
+  .py-workspace {
+    padding: 10px;
+  }
+  .py-workspace h3 {
+    flex-basis: 100%;
+  }
+  .py-workspace pre {
+    font-size: 13px;
+  }
+  .py-workspace button {
+    font-size: 12px;
+    padding: 8px 10px;
+  }
+}
